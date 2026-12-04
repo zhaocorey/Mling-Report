@@ -98,6 +98,7 @@ paper	Cure-SFT: Diagnostic-Guided Data Curation for Instruction Tuning
 paper	Curriculum Reinforcement Learning Can Incentivize Reasoning Capacity in LLMs Beyond the Base Model
 paper	Curriculum Reinforcement Learning from Easy to Hard Tasks Improves LLM Reasoning (E2H Reasoner)
 paper	DADFS: Dynamic Adaptive Data Filtering and Sampling
+paper	DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining
 paper	DaMo: Data Mixing Optimizer in Fine-tuning Multimodal LLMs
 paper	DAPT-Bench: A Dynamic Benchmark for Domain-Adaptive Pre-Training with Contaminated Data
 paper	Data Attribution at Scale via Influence Matrix Estimation
@@ -390,6 +391,7 @@ paper	三、多语言数据策划的「案例库」持续扩展
 paper	三、数据选择从「近视」到「远视」的范式转移
 paper	三、方法论趋势
 paper	与之前调研的对比
+paper	与之前调研的对比分析
 paper	与历史报告的纵向对比
 paper	与历史调研的对比
 paper	二、主题分布变化
@@ -515,6 +517,7 @@ tool	data_strategy_survey
 tool	DataFlex (OpenDCAI)
 tool	DataMaster (NJU WebSoft)
 tool	dataset-foundry
+tool	DatasetFactory
 tool	DatasetForge
 tool	DataWarden
 tool	DeMix

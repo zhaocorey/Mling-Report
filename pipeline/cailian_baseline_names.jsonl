@@ -42,6 +42,7 @@ paper	Automatic Instruction Data Selection via Uncertainty-Aware Influence Maxim
 paper	Beyond Correctness: Compute-Responsive Data Selection for Reasoning Model Post-Training
 paper	Beyond Data Schedule: Fast LLM Pretraining on Data Mixtures by Loss-Reweighting (LARE)
 paper	Beyond Random Sampling: Efficient Language Model Pretraining via Curriculum Learning
+paper	Beyond Sample Hardness: Adaptive Data Selection through Learning Dynamics
 paper	Beyond Shapley: An Influence-Based Data Auditing Pipeline for LLM Alignment and Evaluation
 paper	BiMix: A Bivariate Data Mixing Law for Language Model Pretraining
 paper	BLADE: Scalable Bi-level Adaptive Data Selection for LLM Training
@@ -68,6 +69,7 @@ paper	CuraWeb: Joint Optimization of Quality, Redundancy, and Diversity for Web-
 paper	Cure-SFT: Diagnostic-Guided Data Curation for Instruction Tuning
 paper	Curriculum Learning Teaches LLMs Long-Horizon Implicit Reasoning, Up To A Limit
 paper	DADFS: A Dynamic Adaptive Data Filtering and Sampling Framework for Optimized Fine-Tuning of Large Language Models
+paper	DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining
 paper	DaMo: Data Mixing Optimizer in Fine-tuning Multimodal LLMs for Mobile Phone Agents
 paper	Data Attribution at Scale via Influence Matrix Estimation
 paper	Data Attribution Should Steer Pretraining
@@ -155,6 +157,7 @@ paper	Learning from the Right Rollouts: Data Attribution for PPO-based LLM Post-
 paper	Learning What Matters: End-to-End Adaptive Calibration Data Selection for LLM Pruning (OASIS)
 paper	LECAT: Measuring LLM Category Learning from Pretraining Data
 paper	LESSER: Post-Training Data Selection with Output-Layer Gradients
+paper	Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility (FROST)
 paper	LIMIT: Less Is More for Instruction Tuning in Text-to-SQL
 paper	LinMix: Data Mixing as Linear Domain Attribution
 paper	LLM Data Selection and Utilization via Dynamic Bi-level Optimization
@@ -297,7 +300,9 @@ tool	Data-Juicer v1.6.0 (with Juicer model)
 tool	data-juicer-multimodal-curation
 tool	data_strategy_survey
 tool	DataFlex
+tool	DatasetFactory
 tool	DatasetForge
+tool	distributed-curator
 tool	follow_the_features
 tool	gfyddha/UDS
 tool	Gitcoder12/Chaos-Control
@@ -305,6 +310,7 @@ tool	JesunAhmadUshno/post-training-data-lab
 tool	jev-dataops
 tool	LLLeoLi/LARF
 tool	LLM Training Data Pipeline
+tool	llm-data-dedup
 tool	LLM-Sanitizer-Pro
 tool	Marin
 tool	mdressman/dataset-scout
