@@ -11,11 +11,11 @@
     ],
     "focus": "Dataset filtering/sampling/construction/retrieval techniques for ML/LLM training",
     "time_range": "Primarily 2023-2026, emphasis on 2024-2025",
-    "last_updated": "2026-11-18T09:17:00+08:00",
-    "total_papers": 265,
-    "total_tools": 59,
+    "last_updated": "2026-11-27T09:00:00+08:00",
+    "total_papers": 277,
+    "total_tools": 64,
     "total_blogs": 14,
-    "total_tools_and_repos": 59
+    "total_tools_and_repos": 64
   },
   "papers": [
     {
@@ -3869,6 +3869,47 @@
       "discovered_date": "2026-11-21",
       "published_date": "2026-10-12",
       "updated_date": "2026-10-12"
+    },
+    {
+      "title": "DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining",
+      "url": "https://arxiv.org/abs/2611.32294",
+      "year": 2026,
+      "authors": "Simin Fan et al.",
+      "published": "2026-11-24",
+      "abstract": "Proposes a lightweight linear auxiliary model DAiSy that predicts gradient-based data utility scores from frozen document embeddings, eliminating forward-backward pass overhead in online data selection. Reduces candidate document scoring cost from full gradient alignment computation to a single linear transformation. Validated in both English and multilingual pretraining scenarios, with improvements carrying over to instruction tuning.",
+      "relevance": "high",
+      "category": "data_selection",
+      "notes": "Directly relevant to online data selection for LLM pretraining. Multilingual validation enhances applicability to low-resource language data selection."
+    },
+    {
+      "title": "Beyond Sample Hardness: Adaptive Data Selection through Learning Dynamics",
+      "authors": [
+        "Hai Gan",
+        "Suorong Yang",
+        "Guang Li",
+        "Baile Xu",
+        "Furao Shen"
+      ],
+      "arxiv_id": "2611.27656",
+      "url": "https://arxiv.org/abs/2611.27656",
+      "date": "2026-11-20",
+      "abstract": "Data selection has emerged as an effective approach to reducing model training costs. However, most existing methods often rely heavily on sample hardness, which may overlook differences in sample learning dynamics and lead to suboptimal sample selection. In this paper, we propose LeDAS, an end-to-end Learning Dynamics-Aware Selection framework for dynamic data selection, which jointly characterizes sample importance through hardness, learning progress, and deterioration, enabling adaptive selection based on evolving training needs.",
+      "relevance": "Proposes LeDAS framework for dynamic data selection considering learning dynamics beyond simple hardness scoring — directly relevant to data curation for LLM training."
+    },
+    {
+      "title": "Let Training Guide Selection: Online Synthetic Data Filtering via Real-Anchored Utility (FROST)",
+      "authors": [
+        "Yanran Wu",
+        "Sana Lakdawala",
+        "Renzo Tassara Miller",
+        "Chongyang Bai",
+        "Sharath Ciddu"
+      ],
+      "arxiv_id": "2609.29988",
+      "url": "https://arxiv.org/abs/2609.29988",
+      "date": "2026-09-24",
+      "abstract": "Synthetic data can scale training supervision when real-world data are limited, but noise and distribution mismatch can reduce its value. Existing synthetic data selection methods often emphasize fidelity or diversity rather than the learner's evolving needs. We propose FROST, an online framework that estimates synthetic-data utility through gradient feedback anchored in real training data. It calibrates batch utility against recent history to determine when filtering is needed and filters samples adaptively.",
+      "relevance": "FROST framework for online synthetic data filtering anchored to real data utility — relevant to data quality control and filtering pipelines for LLM training."
     }
   ],
   "tools_and_repos": [
@@ -4474,6 +4515,32 @@
         "streaming"
       ],
       "notes": "New repository implementing streaming data curation with quality filtering and deduplication."
+    },
+    {
+      "name": "DatasetFactory",
+      "url": "https://github.com/MdMuzammilNihal/DatasetFactory",
+      "stars": 0,
+      "description": "Reproducible multi-domain data-curation pipeline for LLM pretraining, with an evaluation framework.",
+      "last_updated": "2026-11-23",
+      "language": "Python",
+      "notes": "New tool not in baseline. Focused on reproducible multi-domain data curation for LLM pretraining."
+    },
+    {
+      "name": "distributed-curator",
+      "url": "https://github.com/KenObata/distributed-curator",
+      "description": "Partition-aware MinHash LSH deduplication library for large-scale text data curation on Apache Spark. Designed for scalable document deduplication in LLM pretraining pipelines.",
+      "stars": 1,
+      "created": "2025-08-04",
+      "last_updated": "2026-07-22",
+      "relevance": "Scalable deduplication tool for pretraining data curation using MinHash LSH on Spark."
+    },
+    {
+      "name": "llm-data-dedup",
+      "url": "https://github.com/kishorhange111/llm-data-dedup",
+      "description": "Pretraining-data dedup from scratch: MinHash, one-permutation hashing, LSH, an exact prefix-filter join as ground truth, and suffix-array substring dedup, measured on 22k real Python files.",
+      "stars": 0,
+      "created": "2026-11-26",
+      "relevance": "New deduplication tool implementing multiple dedup strategies (MinHash, OPH, LSH, suffix-array) specifically for LLM pretraining data."
     }
   ],
   "blog_posts_and_tutorials": [
